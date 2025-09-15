@@ -1,0 +1,14 @@
+C:\Users\Ozgur\OneDrive\Masaüstü\Votingapp\bin\Debug\net9.0\Votingapp.exe
+C:\Users\Ozgur\OneDrive\Masaüstü\Votingapp\bin\Debug\net9.0\Votingapp.deps.json
+C:\Users\Ozgur\OneDrive\Masaüstü\Votingapp\bin\Debug\net9.0\Votingapp.runtimeconfig.json
+C:\Users\Ozgur\OneDrive\Masaüstü\Votingapp\bin\Debug\net9.0\Votingapp.dll
+C:\Users\Ozgur\OneDrive\Masaüstü\Votingapp\bin\Debug\net9.0\Votingapp.pdb
+C:\Users\Ozgur\OneDrive\Masaüstü\Votingapp\obj\Debug\net9.0\Votingapp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ozgur\OneDrive\Masaüstü\Votingapp\obj\Debug\net9.0\Votingapp.AssemblyInfoInputs.cache
+C:\Users\Ozgur\OneDrive\Masaüstü\Votingapp\obj\Debug\net9.0\Votingapp.AssemblyInfo.cs
+C:\Users\Ozgur\OneDrive\Masaüstü\Votingapp\obj\Debug\net9.0\Votingapp.csproj.CoreCompileInputs.cache
+C:\Users\Ozgur\OneDrive\Masaüstü\Votingapp\obj\Debug\net9.0\Votingapp.dll
+C:\Users\Ozgur\OneDrive\Masaüstü\Votingapp\obj\Debug\net9.0\refint\Votingapp.dll
+C:\Users\Ozgur\OneDrive\Masaüstü\Votingapp\obj\Debug\net9.0\Votingapp.pdb
+C:\Users\Ozgur\OneDrive\Masaüstü\Votingapp\obj\Debug\net9.0\Votingapp.genruntimeconfig.cache
+C:\Users\Ozgur\OneDrive\Masaüstü\Votingapp\obj\Debug\net9.0\ref\Votingapp.dll
